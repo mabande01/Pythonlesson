@@ -1,6 +1,5 @@
 def hello(name, lang):
-    greetings = {
-        
+    greetings = {}
 
 import argparse
 
